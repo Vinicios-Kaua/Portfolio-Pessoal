@@ -93,7 +93,7 @@ const CONFIG = {
       { year: "2025", title: "Excel do Básico ao Avançado", place: "Senac SP", hours: "72h" },
       { year: "2024", title: "Leitura e Interpretação de Desenho Técnico", place: "Meafocus", hours: "40h" },
       { year: "2021", title: "Curso de Informática", place: "MicroPro", hours: "4h" },
-      { year: "2026", title: "Engenharia de Software (2º semestre)", place: "Anhanguera Educacional", hours: "" },
+      { year: "2026", title: "Engenharia de Software (2º\u00a0semestre)", place: "Anhanguera Educacional", hours: "" },
     ],
   },
 
